@@ -1,0 +1,186 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    overflow-x: hidden
+}
+body {
+     height: auto; /* permite que a página cresça */
+  min-height: 100vh; /* garante que preencha pelo menos a tela */
+}
+.banner {
+    background: url(imgs/tyler-lastovich-h7B7Ez2yfQc-unsplash.jpg);
+height: 100vh;
+width: 100vw;
+   background-size: cover;
+    background-position: center;
+    height: 100vh;
+    min-height: 600px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+
+}
+.content {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+margin: 0 auto;
+      text-align: center;
+    & h1 {
+        color: white;
+        font-size: 100px;
+        font-family: "Montserrat", sans-serif;
+    }
+    & h2 {
+        color: white;
+        font-size: 25px;
+        font-weight: 300;
+        font-family: "Work Sans", sans-serif;
+    }
+    & .inline-content {
+        gap: 5px;
+        display: flex;
+        align-items: center;
+margin-bottom: 28px;
+        & hr {
+        background-color: white;
+        transform: rotate(90deg);
+        margin-left: 20px;
+        margin-right: 20px;
+        height: 34px;
+        width: 2.5px;
+        border: none;
+        outline: none;
+        
+}
+
+        & p {
+            color: white;
+            font-size: 25px;
+            font-family: "Work Sans", sans-serif;
+        }
+    }
+
+    & .templates {
+        display: flex;
+        gap: 25px;
+        margin-bottom: 28px;
+        & h2 {
+            font-size: 20px;
+            
+        }
+    }
+& .inline-year {
+     display: flex;
+     align-items: center;
+     justify-content: center;
+     gap: 20px;
+     & hr {
+        background-color: white;
+        transform: rotate(90deg);
+        margin-left: 20px;
+        margin-right: 20px;
+        height: 34px;
+        width: 2.5px;
+        border: none;
+        outline: none;
+     }
+     & p {
+        color: white;
+        font-size: 20px;
+         font-family: "Work Sans", sans-serif;
+     }
+}
+}
+
+
+.page {
+    height: 100vh;
+    width: 100vw;
+    & header {
+        display: flex;
+        justify-content: space-between;
+align-items: center;
+
+& .logo {
+    font-family: "Montserrat", sans-serif;
+}
+        & .nav-list {
+
+            & ul {
+                margin-left: 34px;
+                list-style-type: none;
+                display: flex;
+                gap: 89px;
+                & li {
+                    & a {
+                        list-style-type: none;
+                        text-decoration: none;
+                        color: #272727;
+                       font-family: "Work Sans", sans-serif;
+                    }
+                }
+            }
+        }
+        & .nav-list2 {
+
+            & ul {
+                list-style-type: none;
+                margin-right: 34px;
+                display: flex;
+                align-items: center;
+                gap: 89px;
+                & li {
+
+                    & a {
+                        text-decoration: none;
+                        color: #272727;
+                        font-family: "Work Sans", sans-serif;
+                    }
+                }
+            }
+        }
+    }
+
+}
+
+.content-page {
+    display: flex;
+
+    & .coluna-esquerda {
+        display: flex;
+        flex-direction: column;
+
+        & .title {
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+           
+            & img {
+              width: 40px;
+              
+            }
+            & h2 {
+                font-size: 20px;
+                font-weight: 400;
+                font-family: "Montserrat", sans-serif;
+            }
+        }
+        & .text {
+display: flex;
+            & h2 {
+                font-size: 20px;
+                font-weight: 400;
+                font-family: "Montserrat", sans-serif;
+                max-width: 624px;
+
+                            padding-right: 20px;
+            border-right: 1px solid #272727;
+height: 200px;
+            }
+        }
+    }
+}
