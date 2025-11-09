@@ -4,6 +4,9 @@
     box-sizing: border-box;
     overflow-x: hidden
 }
+html, body {
+    scroll-behavior: smooth;
+}
 body {
      height: auto; /* permite que a página cresça */
   min-height: 100vh; /* garante que preencha pelo menos a tela */
@@ -22,6 +25,7 @@ width: 100vw;
     text-align: center;
 
 }
+
 .content {
     display: flex;
     flex-direction: column;
@@ -29,6 +33,8 @@ width: 100vw;
     align-items: center;
 margin: 0 auto;
       text-align: center;
+      position: relative;
+      height: 410px;
     & h1 {
         color: white;
         font-size: 100px;
@@ -41,7 +47,7 @@ margin: 0 auto;
         font-family: "Work Sans", sans-serif;
     }
     & .inline-content {
-        gap: 5px;
+        gap: 10px;
         display: flex;
         align-items: center;
 margin-bottom: 28px;
@@ -66,18 +72,26 @@ margin-bottom: 28px;
 
     & .templates {
         display: flex;
-        gap: 25px;
         margin-bottom: 28px;
+        gap: 20px;
+        align-items: center;
         & h2 {
             font-size: 20px;
             
         }
+        & img {
+            width: 10px;
+            height: 10px;
+        }
     }
 & .inline-year {
      display: flex;
-     align-items: center;
-     justify-content: center;
-     gap: 20px;
+    position: absolute;
+    bottom: 40px;
+    left: 43;
+    align-items: center;
+    justify-content: center;
+     gap: 10px;
      & hr {
         background-color: white;
         transform: rotate(90deg);
@@ -146,14 +160,19 @@ align-items: center;
     }
 
 }
-
+.container {
+    display: flex;
+    align-items: center;
+    height: 90vh;
+    width: 100vw;
+}
 .content-page {
     display: flex;
-
+    align-items: center;
     & .coluna-esquerda {
         display: flex;
         flex-direction: column;
-
+    justify-content: center;
         & .title {
             display: flex;
             flex-direction: column;
@@ -171,6 +190,8 @@ align-items: center;
         }
         & .text {
 display: flex;
+align-items: center;
+justify-content: center;
             & h2 {
                 font-size: 20px;
                 font-weight: 400;
@@ -182,5 +203,75 @@ display: flex;
 height: 200px;
             }
         }
+    }
+}
+.coluna-direita {
+    width: 100vw;
+    
+    display: flex;
+    justify-content: center;
+    & .sections {
+        display: flex;
+        gap: 40px;
+    }
+}
+.img-page {
+    width: 30px;
+    height: 30px;
+    margin-top: 20px;
+}
+.p-page {
+    font-family: "Montserrat", sans-serif;
+}
+.hr-page {
+    width: 52px;
+}
+.one {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 5px;
+}
+.two {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 5px;
+}
+.three {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 5px;
+}
+.four {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 5px;
+}
+
+/* Scroll reveal utility */
+.reveal {
+    opacity: 0;
+    transform: translateY(18px);
+    transition: opacity 520ms cubic-bezier(.2,.9,.2,1), transform 520ms cubic-bezier(.2,.9,.2,1);
+    will-change: opacity, transform;
+}
+.reveal.visible {
+    opacity: 1;
+    transform: none;
+}
+
+/* small stagger helper when data-delay is provided (ms) */
+.reveal[data-delay] {
+    transition-delay: 0ms; /* actual delay handled in JS for precise control */
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .reveal {
+        opacity: 1 !important;
+        transform: none !important;
+        transition: none !important;
     }
 }
